@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<body>
+<h2>Low Inventory Alert</h2>
+<p>The following product has fallen below the minimum stock threshold:</p>
+<table>
+    <tr>
+        <td><strong>Product:</strong></td>
+        <td th:text="${productName}"></td>
+    </tr>
+    <tr>
+        <td><strong>Product ID:</strong></td>
+        <td th:text="${productId}"></td>
+    </tr>
+    <tr>
+        <td><strong>Current Stock:</strong></td>
+        <td th:text="${currentStock}"></td>
+    </tr>
+    <tr>
+        <td><strong>Minimum Threshold:</strong></td>
+        <td th:text="${threshold}"></td>
+    </tr>
+</table>
+<p>Please restock this item as soon as possible.</p>
+</body>
+</html>
