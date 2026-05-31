@@ -8,6 +8,7 @@ import java.util.Arrays;
 public enum NotificationMeta {
     ORDER_COMPLETE(NotificationType.ORDER_COMPLETE, "email/order-complete", "Your Order is Confirmed!"),
     USER_REGISTRATION(NotificationType.USER_REGISTRATION,"email/user-registration", "Welcome to MotoCart!"),
+    ADMIN_REGISTRATION(NotificationType.ADMIN_REGISTRATION, "email/admin-registration", "New Admin Registration"),
     INVENTORY_ALERT(NotificationType.INVENTORY_ALERT, "email/inventory-alert.html", "Low Inventory Alert"),
     PASSWORD_RESET(NotificationType.PASSWORD_RESET, "email/password-reset", "Password Reset Request");
 

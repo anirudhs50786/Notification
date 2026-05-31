@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<body>
+<h2>Admin Access Granted – Welcome to MotoCart, <span th:text="${recipientName}"></span>!</h2>
+<p>Your administrator account has been successfully created.</p>
+<p>You now have access to MotoCart’s administrative features, including system management and privileged operations.</p>
+<p>
+    <strong>Admin Portal:</strong><br/>
+    <a th:href="${loginLink}">Access Admin Dashboard</a>
+</p>
+<p>For security reasons, please ensure:</p>
+<ul>
+    <li>You keep your credentials confidential</li>
+    <li>You use a strong password</li>
+    <li>You log out after completing administrative tasks</li>
+</ul>
+<p>
+    If you were not expecting this access or believe this was granted in error, please contact the support team immediately.
+</p>
+<p>— MotoCart Security Team</p>
+</body>
+</html>
