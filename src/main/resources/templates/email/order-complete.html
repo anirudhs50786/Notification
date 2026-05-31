@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html xmlns:th="http://www.thymeleaf.org">
 <body>
-<h2>Thank you for your order, <span th:text="${customerName}"></span>!</h2>
+<h2>Thank you for your order, <span th:text="${recipientName}"></span>!</h2>
 <p>Your order <strong th:text="${orderId}"></strong> has been confirmed.</p>
 <table>
     <tr th:each="item : ${items}">

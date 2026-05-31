@@ -34,6 +34,7 @@ public class NotificationService {
     public void sendEmail(NotificationEvent event) {
         NotificationMeta notificationMeta = NotificationMeta.from(event.getNotificationType());
         String recipientEmail = event.getRecipientEmail();
+        String recipientName = event.getRecipientName();
 
         if (recipientEmail == null || recipientEmail.isEmpty()) {
             recipientEmail = userService.getUserById(event.getUserId()).getEmail();
@@ -42,6 +43,10 @@ public class NotificationService {
             }
         }
 
+        if (recipientName == null) {
+            recipientName = userService.getFormattedName(event.getUserId());
+        }
+        event.getPayload().putIfAbsent("recipientName", recipientName);
         String templateName = notificationMeta.getTemplate();
         if (Arrays.stream(NotificationMeta.values()).noneMatch(e -> e.getTemplate().equals(templateName))) {
             throw new GlobalException("Invalid email template: " + templateName);
